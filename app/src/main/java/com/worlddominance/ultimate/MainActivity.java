@@ -1,4 +1,3 @@
-```java
 package com.worlddominance.ultimate;
 
 import android.Manifest;
@@ -136,4 +135,3 @@ public class MainActivity extends Activity {
         }
     }
 }
-```
